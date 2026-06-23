@@ -1,7 +1,7 @@
 # ================================================================
 #   NeuralRetail – FastAPI Scoring API
 #   Amdox Technologies | AMX-DS-2026-04 | April 2026
-#   Prepared by: Ayush Tiwari | Data Science & Analytics
+#   Prepared by: Aaradhya Malaviya | Data Science & Analytics
 #
 #   HOW TO RUN (in a terminal):
 #   uvicorn fastapi_app:app --reload --port 8000
@@ -12,8 +12,6 @@
 import os
 from datetime import datetime
 from pathlib import Path
-
-from xgboost import data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -30,7 +28,7 @@ app = FastAPI(
     title       = "NeuralRetail API",
     description = "AI-Powered Sales Intelligence — Amdox Technologies",
     version     = "1.0.0",
-    contact     = {"name": "Ayush Tiwari"},
+    contact     = {"name": "Aaradhya Malaviya"},
 )
 @app.get("/")
 def home():

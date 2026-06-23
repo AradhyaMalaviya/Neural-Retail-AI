@@ -26,6 +26,10 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 import requests
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data"
 
 # ── Page config ───────────────────────────────────────────────
 st.set_page_config(
@@ -116,10 +120,10 @@ def apply_layout(fig, title="", height=380):
 # ── Data loading ─────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_excel("online_retail_CLEANED.xlsx")
-    rfm = pd.read_excel("rfm_segments_churn.xlsx")
-    inv = pd.read_excel("inventory_eoq.xlsx")
-    fc = pd.read_excel("demand_forecast.xlsx")
+    df = pd.read_excel(DATA_DIR / "online_retail_CLEANED.xlsx")
+    rfm = pd.read_excel(DATA_DIR / "rfm_segments_churn.xlsx")
+    inv = pd.read_excel(DATA_DIR / "inventory_eoq.xlsx")
+    fc = pd.read_excel(DATA_DIR / "demand_forecast.xlsx")
 
     df["InvoiceDate"] = pd.to_datetime(df["InvoiceDate"])
     fc["ds"] = pd.to_datetime(fc["ds"])
@@ -175,7 +179,7 @@ with st.sidebar:
                 border:1px solid #2a2a3e;margin-bottom:10px'>
         <div style='font-size:10px;letter-spacing:2px;color:{MUTED};
                     text-transform:uppercase;margin-bottom:6px'>Prepared By</div>
-        <div style='font-size:17px;font-weight:700;color:white'>Ayush Tiwari</div>
+        <div style='font-size:17px;font-weight:700;color:white'>Aaradhya Malaviya</div>
         <div style='font-size:11px;color:{SECONDARY};margin-top:3px'>
             Data Science & Analytics
         </div>

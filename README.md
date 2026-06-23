@@ -6,7 +6,7 @@
 
 **Amdox Technologies | AMX-DS-2026-04 | April 2026**
 
-*Prepared by: **Ayush Tiwari** | Data Science & Analytics*
+*Prepared by: **Aaradhya Malaviya** | Data Science & Analytics*
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-green?logo=fastapi)](https://fastapi.tiangolo.com)
@@ -407,7 +407,7 @@ uvicorn fastapi_app:app --host 0.0.0.0 --port 10000
 
 ## 👤 Author
 
-**Ayush Tiwari**
+**Aaradhya Malaviya**
 Data Science & Analytics
 Amdox Technologies | AMX-DS-2026-04
 April 2026

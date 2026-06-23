@@ -1,6 +1,6 @@
 # NeuralRetail – AI Sales Intelligence Platform
 # Amdox Technologies | AMX-DS-2026-04
-# Prepared by: Ayush Tiwari
+# Prepared by: Aaradhya Malaviya
 
 # ── Core Data ─────────────────────────────────────────────────
 pandas>=2.0.0
@@ -16,7 +16,7 @@ joblib>=1.3.0
 
 # ── Time Series Forecasting ───────────────────────────────────
 prophet>=1.1.5
-pystan>=3.0.0
+# pystan>=3.0.0  # Removed: not needed on Windows; prophet uses cmdstanpy
 
 # ── API ───────────────────────────────────────────────────────
 fastapi>=0.110.0
